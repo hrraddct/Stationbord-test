@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spoor Info Scherm</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400&display=swap" rel="stylesheet">
+  <style>
+    body {
+      background-color: #0b1b3b;
+      font-family: 'Inter', sans-serif;
+      color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 90%;
+      max-width: 1100px;
+      background-color: #0e1e42;
+      border: 2px solid #324b7a;
+    }
+
+    th, td {
+      border: 1px solid #324b7a;
+      padding: 8px 10px;
+      text-align: center;
+      font-size: 18px;
+    }
+
+    th {
+      background-color: #0b1833;
+      font-weight: bold;
+      color: #ffffff;
+      font-size: 16px;
+      text-transform: uppercase;
+    }
+
+    td {
+      background-color: #0e1e42;
+      color: #ffffff;
+    }
+
+    .header {
+      background-color: #0b1833;
+    }
+
+    .green {
+      color: #00ff66;
+      font-weight: 600;
+    }
+
+    .red {
+      color: #ff3333;
+      font-weight: 600;
+    }
+
+    .track {
+      color: #00ff66;
+      font-weight: 600;
+    }
+
+    .status-green {
+      color: #00ff66;
+    }
+
+    .status-red {
+      color: #ff3333;
+      font-weight: bold;
+    }
+
+    .destination {
+      font-weight: 600;
+    }
+
+    .dual {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      font-size: 16px;
+    }
+
+    tr:hover td {
+      background-color: #142a5e;
+    }
+
+    @media (max-width: 768px) {
+      th, td {
+        font-size: 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <table>
+    <tr class="header">
+      <th>Vertrektijd</th>
+      <th>Spoor</th>
+      <th>Bestemming</th>
+      <th>Destination</th>
+      <th>IC/S</th>
+      <th>Status</th>
+    </tr>
+
+    <tr>
+      <td class="green">12:40</td>
+      <td class="track">11</td>
+      <td class="destination green">ANTWERPEN-CENTRAAL</td>
+      <td class="destination green">ANVERS-CENTRAL</td>
+      <td>S1 1786</td>
+      <td class="status-green">OP SPOOR</td>
+    </tr>
+
+    <tr>
+      <td class="green">12:58</td>
+      <td class="track">01</td>
+      <td class="destination green">OOSTENDE</td>
+      <td class="destination green">OSTENDE</td>
+      <td>IC 514</td>
+      <td class="status-green">OP SPOOR</td>
+    </tr>
+
+    <tr>
+      <td class="red">13:11</td>
+      <td>05</td>
+      <td>KORTRIJK</td>
+      <td>COURTRAI</td>
+      <td>IC 409</td>
+      <td class="status-red">+04'</td>
+    </tr>
+
+    <tr>
+      <td>13:23</td>
+      <td>10</td>
+      <td>BRUSSEL-ZUID</td>
+      <td>BRUXELLES-SUD</td>
+      <td>IC 2110</td>
+      <td>ONDERWEG</td>
+    </tr>
+
+    <tr>
+      <td class="red">13:38</td>
+      <td>02</td>
+      <td>GENT-SINT-PIETERS</td>
+      <td>GAND-SAINT-PIERRE</td>
+      <td>IC 2209</td>
+      <td class="status-red">+02'</td>
+    </tr>
+
+    <tr>
+      <td>13:45</td>
+      <td class="red">04</td>
+      <td>...USSELS AIRPORT-ZAVT...</td>
+      <td>...NTEM AÉROPORT DE B...</td>
+      <td>IC 3731</td>
+      <td class="status-red">SPOORVERANDERING</td>
+    </tr>
+
+    <tr>
+      <td class="red">13:51</td>
+      <td class="red">08</td>
+      <td class="red">AALST</td>
+      <td class="red">ALST</td>
+      <td>S10 2083</td>
+      <td class="status-red">GEANNULEERD</td>
+    </tr>
+
+    <tr>
+      <td>14:07</td>
+      <td>03</td>
+      <td>CHARLEROI-CENTRAAL</td>
+      <td>CHARLEROI-CENTRAL</td>
+      <td>IC 2012</td>
+      <td>ONDERWEG</td>
+    </tr>
+  </table>
+</body>
+</html>
